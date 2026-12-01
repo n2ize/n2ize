@@ -28,7 +28,7 @@ jobs:
       - name: Fetch Chrome Web Store metrics
         run: node scripts/update-cws-stats.mjs
         env:
-          CWS_PUBLISHER_ID: ${{ vars.CWS_PUBLISHER_ID }}
+          CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
           CWS_SERVICE_ACCOUNT_JSON: ${{ secrets.CWS_SERVICE_ACCOUNT_JSON }}
 
       - name: Commit updated README
