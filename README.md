@@ -39,7 +39,23 @@
 <h3>Nessie – Chrome Extension</h3>
 <p>Automatic grade calculation for NESA.</p>
 <!-- NESSIE_STATS_START -->
-Loading statistics...
+<table>
+  <tr>
+    <td><b>Total installs</b></td>
+    <td align="right"><b>25</b></td>
+  </tr>
+  <tr>
+    <td><b>Installs (7 days)</b></td>
+    <td align="right"><b>18</b></td>
+  </tr>
+  <tr>
+    <td><b>Users (7 days)</b></td>
+    <td align="right"><b>29</b></td>
+  </tr>
+</table>
+<p>
+  <sub>Updated: 2026-12-01 · Chrome Web Store API</sub>
+</p>
 <!-- NESSIE_STATS_END -->
 <p><a href="https://chromewebstore.google.com/detail/nessie/ihjmcjoljpmlnjohaoimnnnmgdhhbeci">View on Chrome Web Store</a></p>
 </td>
