@@ -36,12 +36,26 @@
 
 <table>
   <tr>
-    <td>
-      ## Nessie – Chrome Extension
-      <!-- NESSIE_STATS_START -->
-      Loading statistics...
-      <!-- NESSIE_STATS_END -->
-    </td>
+    <td width="50%">
+  <h3>Nessie – Chrome Extension</h3>
+
+  <p>
+    Automatic grade calculation for NESA.
+  </p>
+
+  <!-- NESSIE_STATS_START -->
+  <table>
+    <tr>
+      <td><b>Total installs</b></td>
+      <td align="right">Loading...</td>
+    </tr>
+    <tr>
+      <td><b>Active users (7d)</b></td>
+      <td align="right">Loading...</td>
+    </tr>
+  </table>
+  <!-- NESSIE_STATS_END -->
+</td>
     <td width="50%" valign="top">
       <h4>🐸 <a href="https://2nize.itch.io/frog-with-a-gun"><b>Frog with a gun</b></a></h4>
       <p>a game built with Godot in development.</p>
