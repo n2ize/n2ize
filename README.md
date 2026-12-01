@@ -39,7 +39,7 @@
 <h3>Nessie – Chrome Extension</h3>
 <p>Automatic grade calculation for NESA.</p>
 <!-- NESSIE_STATS_START -->
-<table width="100%">
+<table>
   <tr>
     <td><b>Total installs</b></td>
     <td align="right"><b>25</b></td>
