@@ -89,9 +89,8 @@ if (rows.length === 0) {
 }
 
 rows.sort((a, b) =>
-  `${a.date.year}-${a.date.month}-${a.date.day}`.localeCompare(
-    `${b.date.year}-${b.date.month}-${b.date.day}`
-  )
+  Date.UTC(a.date.year, a.date.month - 1, a.date.day) -
+  Date.UTC(b.date.year, b.date.month - 1, b.date.day)
 );
 
 const getMetric = (row, name) =>
@@ -137,9 +136,8 @@ const updated = readme.replace(
 );
 
 if (updated === readme) {
-  throw new Error("README markers not found or no changes made");
+  console.log("README already up to date.");
+} else {
+  await fs.writeFile("README.md", updated);
+  console.log("README updated successfully!");
 }
-
-await fs.writeFile("README.md", updated);
-
-console.log("README updated successfully!");
