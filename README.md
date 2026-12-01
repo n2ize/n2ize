@@ -37,29 +37,32 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-  <h3>Nessie – Chrome Extension</h3>
+      <h3>Nessie – Chrome Extension</h3>
 
-  <p>
-    Automatic grade calculation for NESA.
-  </p>
-    <!-- NESSIE_STATS_START -->
-    Loading statistics...
-    <!-- NESSIE_STATS_END -->
-    <p>
-      <a href="https://chromewebstore.google.com/detail/nessie/ihjmcjoljpmlnjohaoimnnnmgdhhbeci">
-        View on Chrome Web Store
-      </a>
-    </p>
+      <p>Automatic grade calculation for NESA.</p>
+
+      <!-- NESSIE_STATS_START -->
+      Loading statistics...
+      <!-- NESSIE_STATS_END -->
+
+      <p>
+        <a href="https://chromewebstore.google.com/detail/nessie/ihjmcjoljpmlnjohaoimnnnmgdhhbeci">
+          View on Chrome Web Store
+        </a>
+      </p>
     </td>
-  </table>
 
-</td>
     <td width="50%" valign="top">
-      <h4>🐸 <a href="https://2nize.itch.io/frog-with-a-gun"><b>Frog with a gun</b></a></h4>
-      <p>a game built with Godot in development.</p>
+      <h3>
+        🐸 <a href="https://2nize.itch.io/frog-with-a-gun">Frog with a gun</a>
+      </h3>
+
+      <p>A game built with Godot.</p>
+
       <img src="https://img.shields.io/badge/Godot-168A36?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
       <img src="https://img.shields.io/badge/In_development-168A36?style=flat-square" alt="In development" />
     </td>
+
   </tr>
 </table>
 
