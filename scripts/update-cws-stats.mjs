@@ -111,29 +111,42 @@ const users7d = getMetric(latest, "users-7d");
 const format = (value) =>
   new Intl.NumberFormat("en-US").format(value);
 
+
 const stats = `
 <!-- NESSIE_STATS_START -->
-| Metric | Value |
-|:--|--:|
-| Total installs | **${format(totalInstalls)}** |
-| Installs (7 days) | **${format(installs7d)}** |
-| Active users (7 days) | **${format(users7d)}** |
-
-<sub>Automatically updated via Chrome Web Store API · Last updated: ${today.toISOString().slice(0, 10)}</sub>
+<table>
+  <tr>
+    <td><b>Total installs</b></td>
+    <td align="right"><b>${format(totalInstalls)}</b></td>
+  </tr>
+  <tr>
+    <td><b>Installs (7 days)</b></td>
+    <td align="right"><b>${format(installs7d)}</b></td>
+  </tr>
+  <tr>
+    <td><b>Users (7 days)</b></td>
+    <td align="right"><b>${format(users7d)}</b></td>
+  </tr>
+</table>
+<p>
+  <sub>Updated: ${today.toISOString().slice(0, 10)} · Chrome Web Store API</sub>
+</p>
 <!-- NESSIE_STATS_END -->
 `;
 
-console.log("Nessie metrics:");
-console.log(stats);
 
 const fs = await import("node:fs/promises");
 
 const readme = await fs.readFile("README.md", "utf8");
 
-const updated = readme.replace(
-  /<!-- NESSIE_STATS_START -->[\s\S]*?<!-- NESSIE_STATS_END -->/,
-  stats.trim()
-);
+const markerRegex =
+  /<!-- NESSIE_STATS_START -->[\s\S]*?<!-- NESSIE_STATS_END -->/;
+
+if (!markerRegex.test(readme)) {
+  throw new Error("Nessie statistics markers not found in README.md");
+}
+
+const updated = readme.replace(markerRegex, stats.trim());
 
 if (updated === readme) {
   console.log("README already up to date.");
