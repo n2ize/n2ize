@@ -36,11 +36,11 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>😺 <a href="https://github.com/n2ize/Catagochi"><b>Catagochi</b></a></h4>
-      <p>virtual cat tamagochi</p>
-      <img src="https://img.shields.io/badge/Godot-168A36?style=flat-square&logo=godotengine&logoColor=white" alt="Godot" />
-      <img src="https://img.shields.io/badge/In_development-168A36?style=flat-square" alt="In development" />
+    <td>
+      ## Nessie – Chrome Extension
+      <!-- NESSIE_STATS_START -->
+      Loading statistics...
+      <!-- NESSIE_STATS_END -->
     </td>
     <td width="50%" valign="top">
       <h4>🐸 <a href="https://2nize.itch.io/frog-with-a-gun"><b>Frog with a gun</b></a></h4>
