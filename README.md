@@ -42,19 +42,19 @@
 <table>
   <tr>
     <td><b>Total installs</b></td>
-    <td align="right"><b>26</b></td>
+    <td align="right"><b>27</b></td>
   </tr>
   <tr>
     <td><b>Installs (7 days)</b></td>
-    <td align="right"><b>0</b></td>
+    <td align="right"><b>1</b></td>
   </tr>
   <tr>
     <td><b>Users (7 days)</b></td>
-    <td align="right"><b>33</b></td>
+    <td align="right"><b>34</b></td>
   </tr>
 </table>
 <p>
-  <sub>Updated: 2026-12-11 · Chrome Web Store API</sub>
+  <sub>Updated: 2026-12-12 · Chrome Web Store API</sub>
 </p>
 <!-- NESSIE_STATS_END -->
 <p><a href="https://chromewebstore.google.com/detail/nessie/ihjmcjoljpmlnjohaoimnnnmgdhhbeci">View on Chrome Web Store</a></p>
