@@ -66,6 +66,15 @@
 <img src="https://img.shields.io/badge/In_development-168A36?style=flat-square" alt="In development" />
 </td>
 </tr>
+<tr></tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>☢️ <a href="https://github.com/lkk965516-sys/ttiwraaucdfwwhtkahrcswmcttsmj">That time I was reincarnated as an underpaid, coffee-dependant factory worker who has to keep a highly reactive core stable while mutant cats attempt to sabotage my job</a></h3>
+<p>A game built during the MFG Gamblers Game Jam.Keep a nuclear core alive for an 11-hour shift by handling dials, switches and buttons from your to-do list, while mutant cats try to sabotage you.</p>
+<img src="https://img.shields.io/badge/MFG_Gamblers_Game_Jam-168A36?style=flat-square" alt="MFG Gamblers Game Jam" />
+<p><a href="https://2nize.itch.io/ttiwraaucdfwwhtkahrcswmcttsmj">Play on itch.io</a></p>
+</td>
+</tr>
 </table>
 
 <h3><img src="https://img.shields.io/badge/CONTACT_ME-168A36?style=for-the-badge" alt="Contact me" /></h3>
