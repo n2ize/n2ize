@@ -50,7 +50,7 @@
   </tr>
   <tr>
     <td><b>Users (7 days)</b></td>
-    <td align="right"><b>38</b></td>
+    <td align="right"><b>37</b></td>
   </tr>
 </table>
 <p>
