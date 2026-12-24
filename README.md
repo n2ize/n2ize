@@ -50,11 +50,11 @@
   </tr>
   <tr>
     <td><b>Users (7 days)</b></td>
-    <td align="right"><b>40</b></td>
+    <td align="right"><b>41</b></td>
   </tr>
 </table>
 <p>
-  <sub>Updated: 2026-12-23 · Chrome Web Store API</sub>
+  <sub>Updated: 2026-12-24 · Chrome Web Store API</sub>
 </p>
 <!-- NESSIE_STATS_END -->
 <p><a href="https://chromewebstore.google.com/detail/nessie/ihjmcjoljpmlnjohaoimnnnmgdhhbeci">View on Chrome Web Store</a></p>
